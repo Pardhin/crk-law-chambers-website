@@ -58,7 +58,7 @@ export function TestimonialsSection({ onOpenReviewsPage }) {
     <section
       id="testimonials"
       ref={sectionRef}
-      className="relative scroll-mt-16 bg-[#101010] py-20 sm:py-28 border-b border-white/[0.05] overflow-hidden"
+      className="relative scroll-mt-16 bg-[#101010] py-14 sm:py-28 border-b border-white/[0.05] overflow-hidden"
     >
       {/* Subtle ambient gold glow */}
       <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(circle_at_30%_50%,rgba(220,160,79,0.05),transparent_55%)]" />
@@ -79,12 +79,12 @@ export function TestimonialsSection({ onOpenReviewsPage }) {
               </span>
             </p>
 
-            <h2 className="font-display font-bold uppercase text-[2rem] sm:text-[2.85rem] lg:text-[3.3rem] leading-[0.98] tracking-[-0.025em]">
+            <h2 className="font-display font-bold uppercase text-[1.8rem] sm:text-[2.85rem] lg:text-[3.3rem] leading-[0.98] tracking-[-0.025em]">
               <span className="text-[#DCA04F]">TRUSTED</span>{' '}
               <span className="text-[#F5F5F5]">BY CLIENTS</span>
             </h2>
 
-            <h3 className="mt-1.5 sm:pl-24 md:pl-36 font-display font-bold uppercase text-[1.6rem] sm:text-[2.3rem] lg:text-[2.75rem] leading-[0.98] tracking-[-0.025em] text-[#555555]">
+            <h3 className="mt-1.5 sm:pl-24 md:pl-36 font-display font-bold uppercase text-[1.35rem] sm:text-[2.3rem] lg:text-[2.75rem] leading-[1.02] sm:leading-[0.98] tracking-[-0.025em] text-[#767676] sm:text-[#555555]">
               ACROSS COMPLEX LEGAL MATTERS
             </h3>
           </div>
@@ -101,7 +101,7 @@ export function TestimonialsSection({ onOpenReviewsPage }) {
 
         {/* Interactive Topic Switcher */}
         <div
-          className={`mt-10 flex flex-wrap items-center gap-2 reveal ${
+          className={`mt-7 sm:mt-10 grid grid-cols-2 sm:flex sm:flex-wrap sm:items-center gap-2 reveal ${
             isVisible ? 'reveal-visible' : ''
           }`}
         >
@@ -112,7 +112,7 @@ export function TestimonialsSection({ onOpenReviewsPage }) {
                 key={tab.id}
                 type="button"
                 onClick={() => handleTopicChange(tab.id)}
-                className={`px-4 py-1.5 rounded-full text-[10px] uppercase tracking-[0.16em] border transition-all duration-300 cursor-pointer ${
+                className={`text-center px-3 sm:px-4 py-2 sm:py-1.5 rounded-full text-[9.5px] sm:text-[10px] uppercase tracking-[0.12em] sm:tracking-[0.16em] border transition-all duration-300 cursor-pointer ${
                   isActive
                     ? 'bg-[#DCA04F] text-[#080808] border-[#DCA04F] font-semibold shadow-[0_0_20px_rgba(220,160,79,0.2)]'
                     : 'bg-[#0A0A0A] text-[#9A9A9A] border-white/[0.1] hover:border-[#DCA04F]/45 hover:text-[#F5F5F5]'
@@ -128,19 +128,19 @@ export function TestimonialsSection({ onOpenReviewsPage }) {
         <div
           onMouseEnter={() => setIsPaused(true)}
           onMouseLeave={() => setIsPaused(false)}
-          className={`mt-6 reveal reveal-delay-1 ${isVisible ? 'reveal-visible' : ''}`}
+          className={`mt-5 sm:mt-6 reveal reveal-delay-1 ${isVisible ? 'reveal-visible' : ''}`}
         >
           <div className="flex flex-col lg:flex-row gap-6 items-stretch">
             {/* Active Review Card */}
-            <div className="w-full lg:w-[82%] shrink-0 bg-[#0A0A0A] border border-white/[0.09] hover:border-[#DCA04F]/35 rounded-2xl p-6 sm:p-10 grid grid-cols-1 md:grid-cols-12 gap-8 items-stretch relative overflow-hidden transition-colors duration-500">
+            <div className="w-full lg:w-[82%] shrink-0 bg-[#0A0A0A] border border-white/[0.09] hover:border-[#DCA04F]/35 rounded-2xl p-5 sm:p-10 grid grid-cols-1 md:grid-cols-12 gap-5 md:gap-8 items-stretch relative overflow-hidden transition-colors duration-500">
               {/* Left clean editorial reviewer metadata column (no glowing AI orb box) */}
               <div
                 key={`meta-${current.id}`}
-                className="animate-testimonial-in md:col-span-4 border-b md:border-b-0 md:border-r border-white/[0.08] pb-6 md:pb-0 md:pr-8 flex flex-col justify-between gap-6"
+                className="animate-testimonial-in md:col-span-4 border-b md:border-b-0 md:border-r border-white/[0.08] pb-4 md:pb-0 md:pr-8 flex flex-col justify-between gap-3.5 md:gap-6"
               >
                 <div>
                   <div className="flex items-center justify-between gap-3">
-                    <span className="font-display font-bold text-3xl sm:text-4xl tracking-[-0.03em] text-[#DCA04F]">
+                    <span className="font-display font-bold text-2xl sm:text-4xl tracking-[-0.03em] text-[#DCA04F]">
                       0{safeIndex + 1}
                     </span>
                     <span className="text-[10px] font-mono tracking-[0.18em] text-[#555555]">
@@ -148,23 +148,23 @@ export function TestimonialsSection({ onOpenReviewsPage }) {
                     </span>
                   </div>
 
-                  <div className="mt-6">
+                  <div className="mt-3 md:mt-6">
                     <p className="text-[10px] uppercase tracking-[0.2em] text-[#6E6E6E]">
                       Client
                     </p>
-                    <p className="mt-1.5 font-display font-semibold uppercase text-base sm:text-lg tracking-[0.04em] text-[#F5F5F5]">
+                    <p className="mt-1 sm:mt-1.5 font-display font-semibold uppercase text-base sm:text-lg tracking-[0.04em] text-[#F5F5F5]">
                       {current.name}
                     </p>
-                    <p className="mt-1 text-[11px] text-[#7D7D7D]">{current.meta}</p>
+                    <p className="mt-0.5 sm:mt-1 text-[11px] text-[#7D7D7D]">{current.meta}</p>
                   </div>
                 </div>
 
-                <div className="space-y-2 pt-4 border-t border-white/[0.06]">
-                  <div className="flex items-center justify-between text-[10px] uppercase tracking-[0.16em]">
+                <div className="space-y-1.5 md:space-y-2 pt-3 md:pt-4 border-t border-white/[0.06]">
+                  <div className="flex items-center justify-between text-[10px] uppercase tracking-[0.14em] sm:tracking-[0.16em]">
                     <span className="text-[#6E6E6E]">Category</span>
                     <span className="text-[#DCA04F] font-medium">{current.category}</span>
                   </div>
-                  <div className="flex items-center justify-between text-[10px] uppercase tracking-[0.16em]">
+                  <div className="flex items-center justify-between text-[10px] uppercase tracking-[0.14em] sm:tracking-[0.16em]">
                     <span className="text-[#6E6E6E]">Posted</span>
                     <span className="text-[#A8A8A8]">{current.time}</span>
                   </div>
@@ -174,10 +174,10 @@ export function TestimonialsSection({ onOpenReviewsPage }) {
               {/* Right animated editorial quote */}
               <div
                 key={`quote-${current.id}`}
-                className="animate-testimonial-in md:col-span-8 flex flex-col justify-between py-1 relative"
+                className="animate-testimonial-in md:col-span-8 flex flex-col justify-between py-0.5 sm:py-1 relative"
               >
                 <div>
-                  <div className="flex items-center justify-between gap-4 mb-6">
+                  <div className="flex items-center justify-between gap-4 mb-4 sm:mb-6">
                     <div
                       className="flex items-center gap-1.5"
                       aria-label={`${current.rating} out of 5 stars`}
@@ -194,17 +194,17 @@ export function TestimonialsSection({ onOpenReviewsPage }) {
                       ))}
                     </div>
 
-                    <span className="text-[9px] uppercase tracking-[0.18em] text-[#787878]">
+                    <span className="text-[9px] uppercase tracking-[0.16em] sm:tracking-[0.18em] text-[#787878]">
                       Verified Google Review
                     </span>
                   </div>
 
-                  <blockquote className="text-base sm:text-lg lg:text-[20px] leading-relaxed text-[#F0F0F0] font-normal">
+                  <blockquote className="text-[15px] sm:text-lg lg:text-[20px] leading-relaxed text-[#F0F0F0] font-normal">
                     “{current.quote}”
                   </blockquote>
                 </div>
 
-                <div className="mt-8 pt-5 border-t border-white/[0.07] flex items-center justify-between gap-4">
+                <div className="mt-5 sm:mt-8 pt-4 sm:pt-5 border-t border-white/[0.07] flex items-center justify-between gap-4">
                   <Quote className="w-4 h-4 text-[#DCA04F]/50" strokeWidth={1.5} />
 
                   <button
@@ -260,7 +260,7 @@ export function TestimonialsSection({ onOpenReviewsPage }) {
           </div>
 
           {/* Animated Progress Dots & Controls */}
-          <div className="mt-7 flex flex-wrap items-center justify-between gap-4">
+          <div className="mt-5 sm:mt-7 flex flex-wrap items-center justify-between gap-4">
             <div className="flex items-center gap-2">
               {activeList.map((item, idx) => {
                 const isActive = idx === safeIndex;

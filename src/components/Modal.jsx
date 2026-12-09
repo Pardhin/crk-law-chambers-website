@@ -20,20 +20,20 @@ export function Modal({ isOpen, onClose, title, subtitle, children }) {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 bg-black/80 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-black/80 backdrop-blur-sm"
       onClick={onClose}
       role="dialog"
       aria-modal="true"
       aria-labelledby="modal-title"
     >
       <div
-        className="relative w-full max-w-2xl max-h-[88vh] overflow-y-auto bg-[#0D0D0D] border border-white/15 rounded-2xl p-6 sm:p-9 shadow-2xl"
+        className="relative w-full max-w-2xl max-h-[90vh] sm:max-h-[88vh] overflow-y-auto bg-[#0D0D0D] border border-white/15 rounded-2xl p-5 sm:p-9 shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         <button
           type="button"
           onClick={onClose}
-          className="absolute top-5 right-5 w-9 h-9 rounded-full border border-white/15 hover:border-[#DCA04F] text-[#B0B0B0] hover:text-[#DCA04F] flex items-center justify-center transition-colors cursor-pointer"
+          className="absolute top-4 right-4 sm:top-5 sm:right-5 w-9 h-9 rounded-full border border-white/15 hover:border-[#DCA04F] text-[#B0B0B0] hover:text-[#DCA04F] flex items-center justify-center transition-colors cursor-pointer"
           aria-label="Close modal"
         >
           <X className="w-4 h-4" />
@@ -162,17 +162,17 @@ export function ConsultationForm({ onClose }) {
         conflict review and confirmation by {FIRM_INFO.firmName}.
       </p>
 
-      <div className="pt-2 flex justify-end gap-3">
+      <div className="pt-2 flex flex-col-reverse sm:flex-row justify-end gap-2.5 sm:gap-3">
         <button
           type="button"
           onClick={onClose}
-          className="px-5 py-2.5 border border-white/15 text-xs uppercase tracking-[0.16em] text-[#B5B5B5] hover:text-[#F5F5F5] transition-colors cursor-pointer"
+          className="w-full sm:w-auto px-5 py-2.5 border border-white/15 text-xs uppercase tracking-[0.16em] text-[#B5B5B5] hover:text-[#F5F5F5] transition-colors cursor-pointer"
         >
           Cancel
         </button>
         <button
           type="submit"
-          className="px-6 py-2.5 bg-[#DCA04F] text-[#080808] text-xs font-semibold uppercase tracking-[0.16em] hover:bg-[#e7b269] transition-colors cursor-pointer"
+          className="w-full sm:w-auto px-6 py-2.5 bg-[#DCA04F] text-[#080808] text-xs font-semibold uppercase tracking-[0.16em] hover:bg-[#e7b269] transition-colors cursor-pointer"
         >
           Submit Inquiry
         </button>
@@ -230,7 +230,7 @@ export function ChambersContactDetails({ onSwitchToConsultation }) {
         <button
           type="button"
           onClick={onSwitchToConsultation}
-          className="px-6 py-2.5 bg-[#DCA04F] text-[#080808] text-xs font-semibold uppercase tracking-[0.16em] hover:bg-[#e7b269] transition-colors cursor-pointer"
+          className="w-full sm:w-auto px-6 py-2.5 bg-[#DCA04F] text-[#080808] text-xs font-semibold uppercase tracking-[0.16em] hover:bg-[#e7b269] transition-colors cursor-pointer"
         >
           Request Consultation Form
         </button>

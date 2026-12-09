@@ -8,7 +8,7 @@ export function ContactSection({ backgroundImage, onOpenConsultation, onOpenCham
     <section
       id="contact"
       ref={sectionRef}
-      className="relative py-32 sm:py-44 bg-[#080808] overflow-hidden border-b border-white/[0.05]"
+      className="relative py-20 sm:py-44 bg-[#080808] overflow-hidden border-b border-white/[0.05]"
     >
       {/* Full-width blurred photographic background */}
       <div className="absolute inset-0 z-0">
@@ -29,12 +29,12 @@ export function ContactSection({ backgroundImage, onOpenConsultation, onOpenCham
           isVisible ? 'reveal-visible' : ''
         }`}
       >
-        <p className="text-[10px] uppercase tracking-[0.24em] text-[#DCA04F] mb-6 flex items-center justify-center gap-2">
+        <p className="text-[10px] uppercase tracking-[0.24em] text-[#DCA04F] mb-5 sm:mb-6 flex items-center justify-center gap-2">
           <span className="w-1.5 h-1.5 rounded-full bg-[#DCA04F]" />
           <span>CHAMBERS CONSULTATION</span>
         </p>
 
-        <h2 className="font-display font-bold uppercase text-[2rem] sm:text-[3.1rem] lg:text-[3.8rem] leading-[0.98] tracking-[-0.03em]">
+        <h2 className="font-display font-bold uppercase text-[1.85rem] sm:text-[3.1rem] lg:text-[3.8rem] leading-[1.03] sm:leading-[0.98] tracking-[-0.03em]">
           <span className="text-[#F5F5F5]">SPEAK WITH </span>
           <span className="text-[#9E9E9E]">A TRUSTED</span>
           <br />
@@ -45,20 +45,20 @@ export function ContactSection({ backgroundImage, onOpenConsultation, onOpenCham
           <span className="text-[#F5F5F5]">MOST</span>
         </h2>
 
-        <div className="mt-10 flex flex-wrap items-center justify-center gap-6 sm:gap-10">
+        <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-10 max-w-xs mx-auto sm:max-w-none">
           <button
             type="button"
             onClick={onOpenConsultation}
-            className="group inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.2em] text-[#F5F5F5] hover:text-[#DCA04F] pb-1.5 border-b border-[#DCA04F] transition-colors cursor-pointer"
+            className="group w-full sm:w-auto inline-flex items-center justify-center gap-2 text-[11px] uppercase tracking-[0.18em] sm:tracking-[0.2em] text-[#080808] sm:text-[#F5F5F5] sm:hover:text-[#DCA04F] font-semibold sm:font-normal bg-[#DCA04F] hover:bg-[#e7b269] sm:bg-transparent sm:hover:bg-transparent px-6 py-3.5 sm:px-0 sm:py-0 sm:pb-1.5 rounded-full sm:rounded-none sm:border-b sm:border-[#DCA04F] transition-colors cursor-pointer"
           >
             <span>REQUEST CONSULTATION</span>
-            <ArrowUpRight className="w-3.5 h-3.5 text-[#DCA04F] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+            <ArrowUpRight className="w-3.5 h-3.5 text-[#080808] sm:text-[#DCA04F] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </button>
 
           <button
             type="button"
             onClick={onOpenChambers}
-            className="group inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.2em] text-[#C5C5C5] hover:text-[#DCA04F] pb-1.5 border-b border-white/25 hover:border-[#DCA04F] transition-colors cursor-pointer"
+            className="group w-full sm:w-auto inline-flex items-center justify-center gap-2 text-[11px] uppercase tracking-[0.18em] sm:tracking-[0.2em] text-[#F5F5F5] sm:text-[#C5C5C5] hover:text-[#DCA04F] bg-[#121212]/90 sm:bg-transparent px-6 py-3.5 sm:px-0 sm:py-0 sm:pb-1.5 rounded-full sm:rounded-none border border-white/20 hover:border-[#DCA04F] sm:border-0 sm:border-b sm:border-white/25 sm:hover:border-[#DCA04F] transition-colors cursor-pointer"
           >
             <PhoneCall className="w-3.5 h-3.5 text-[#DCA04F]" />
             <span>CONTACT CHAMBERS</span>

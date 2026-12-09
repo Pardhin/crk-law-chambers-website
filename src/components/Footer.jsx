@@ -7,10 +7,10 @@ export function Footer({ onOpenPolicy, onOpenConsultation, onNavigate }) {
   const [footerRef, isVisible] = useScrollReveal({ threshold: 0.08 });
 
   return (
-    <footer ref={footerRef} className="bg-[#080808] pt-16 pb-8 overflow-hidden">
-      <div className="max-w-[1600px] mx-auto px-6 sm:px-10 lg:px-14">
+    <footer ref={footerRef} className="bg-[#080808] pt-12 sm:pt-16 pb-8 overflow-hidden">
+      <div className="max-w-[1600px] mx-auto px-5 sm:px-10 lg:px-14">
         {/* Clean balanced 3-column bar spanning full width */}
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/[0.08] items-start">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 sm:gap-10 pb-9 sm:pb-12 border-b border-white/[0.08] items-start">
           {/* Left: Brand & Consultation CTA */}
           <div className="md:col-span-4 space-y-4">
             <a
@@ -89,18 +89,18 @@ export function Footer({ onOpenPolicy, onOpenConsultation, onNavigate }) {
               {FIRM_INFO.contact.address}
             </p>
 
-            <div className="flex md:justify-end items-center gap-5 pt-2">
+            <div className="flex md:justify-end items-center gap-5 pt-1 sm:pt-2">
               <button
                 type="button"
                 onClick={() => onOpenPolicy('privacy')}
-                className="text-[11px] text-[#707070] hover:text-[#DCA04F] transition-colors cursor-pointer"
+                className="text-[11px] text-[#888888] sm:text-[#707070] hover:text-[#DCA04F] py-1.5 sm:py-0 transition-colors cursor-pointer"
               >
                 Privacy Policy
               </button>
               <button
                 type="button"
                 onClick={() => onOpenPolicy('terms')}
-                className="text-[11px] text-[#707070] hover:text-[#DCA04F] transition-colors cursor-pointer"
+                className="text-[11px] text-[#888888] sm:text-[#707070] hover:text-[#DCA04F] py-1.5 sm:py-0 transition-colors cursor-pointer"
               >
                 Terms &amp; Conditions
               </button>
@@ -109,9 +109,9 @@ export function Footer({ onOpenPolicy, onOpenConsultation, onNavigate }) {
         </div>
 
         {/* Oversized bottom copyright typography spanning full container width */}
-        <div className="pt-10 pb-4">
+        <div className="pt-8 sm:pt-10 pb-4">
           <div
-            className={`font-display font-bold uppercase tracking-[-0.04em] leading-[0.88] text-[clamp(2rem,7.6vw,7.4rem)] whitespace-nowrap overflow-hidden text-center select-none reveal ${
+            className={`font-display font-bold uppercase tracking-[-0.04em] leading-[0.88] text-[clamp(1.1rem,5.8vw,2rem)] sm:text-[clamp(2rem,7.6vw,7.4rem)] whitespace-nowrap overflow-hidden text-center select-none reveal ${
               isVisible ? 'reveal-visible' : ''
             }`}
           >

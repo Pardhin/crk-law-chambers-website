@@ -35,25 +35,25 @@ export function LegalStrategySection({ backgroundImage }) {
             <span>METHODOLOGY</span>
           </p>
 
-          <h2 className="font-display font-bold uppercase text-[1.75rem] sm:text-[2.25rem] lg:text-[2.65rem] leading-[0.98] tracking-[-0.025em]">
+          <h2 className="font-display font-bold uppercase text-[1.6rem] sm:text-[2.25rem] lg:text-[2.65rem] leading-[1.02] sm:leading-[0.98] tracking-[-0.025em]">
             <span className="text-[#DCA04F]">PROVEN</span>{' '}
             <span className="text-[#F5F5F5]">LEGAL STRATEGY</span>
           </h2>
 
-          <h3 className="mt-1 sm:pl-24 md:pl-36 font-display font-bold uppercase text-[1.5rem] sm:text-[1.95rem] lg:text-[2.3rem] leading-[0.98] tracking-[-0.025em] text-[#555555]">
+          <h3 className="mt-1 sm:pl-24 md:pl-36 font-display font-bold uppercase text-[1.28rem] sm:text-[1.95rem] lg:text-[2.3rem] leading-[1.04] sm:leading-[0.98] tracking-[-0.025em] text-[#767676] sm:text-[#555555]">
             BACKED BY REAL CASE EXPERIENCE
           </h3>
         </div>
 
         {/* Distinctive circular geometric line illustration scaled to fit single view */}
         <div
-          className={`reveal reveal-delay-1 my-7 sm:my-9 flex justify-center ${
+          className={`reveal reveal-delay-1 my-4 sm:my-9 flex justify-center ${
             isVisible ? 'reveal-visible' : ''
           }`}
         >
           <svg
             viewBox="0 0 920 260"
-            className="w-full max-w-[780px] h-auto animate-ring-breath"
+            className="w-full max-w-[780px] h-auto max-h-[120px] sm:max-h-none animate-ring-breath"
             fill="none"
             aria-hidden="true"
           >

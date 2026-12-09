@@ -8,6 +8,7 @@ export function useScrollReveal(options = {}) {
     const node = ref.current;
     if (!node) return;
 
+    const isMobile = typeof window !== 'undefined' && window.innerWidth < 640;
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
@@ -16,8 +17,8 @@ export function useScrollReveal(options = {}) {
         }
       },
       {
-        threshold: options.threshold ?? 0.12,
-        rootMargin: options.rootMargin ?? '0px 0px -40px 0px',
+        threshold: isMobile ? 0.01 : (options.threshold ?? 0.12),
+        rootMargin: isMobile ? '0px 0px 40px 0px' : (options.rootMargin ?? '0px 0px -40px 0px'),
       }
     );
 

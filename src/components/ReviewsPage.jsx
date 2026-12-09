@@ -79,7 +79,7 @@ export function ReviewsPage({ backgroundImage, onBackHome, onOpenConsultation })
   return (
     <div className="min-h-screen bg-[#080808] text-[#F5F5F5] pb-20">
       {/* Cinematic Atmospheric Header */}
-      <section className="relative pt-28 sm:pt-36 pb-14 border-b border-white/[0.06] overflow-hidden">
+      <section className="relative pt-24 sm:pt-36 pb-10 sm:pb-14 border-b border-white/[0.06] overflow-hidden">
         <div className="absolute inset-0 z-0 pointer-events-none">
           {backgroundImage && (
             <img
@@ -94,7 +94,7 @@ export function ReviewsPage({ backgroundImage, onBackHome, onOpenConsultation })
         </div>
 
         <div className="relative z-10 max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
-          <div className="flex flex-wrap items-center justify-between gap-4 mb-10">
+          <div className="flex flex-wrap items-center justify-between gap-4 mb-7 sm:mb-10">
             <button
               type="button"
               onClick={onBackHome}
@@ -122,37 +122,37 @@ export function ReviewsPage({ backgroundImage, onBackHome, onOpenConsultation })
                 <span>CLIENT TESTIMONIALS · {FIRM_INFO.location.toUpperCase()}</span>
               </p>
 
-              <h1 className="font-display font-bold uppercase text-[2.2rem] sm:text-[3.4rem] lg:text-[4.1rem] leading-[0.94] tracking-[-0.03em]">
+              <h1 className="font-display font-bold uppercase text-[1.95rem] sm:text-[3.4rem] lg:text-[4.1rem] leading-[0.96] sm:leading-[0.94] tracking-[-0.03em]">
                 <span className="text-[#F5F5F5]">VOICES OF </span>
                 <span className="text-[#DCA04F]">TRUST</span>
                 <br />
-                <span className="text-[#555555]">FROM REAL CLIENTS</span>
+                <span className="text-[#767676] sm:text-[#555555]">FROM REAL CLIENTS</span>
               </h1>
             </div>
 
-            <div className="grid grid-cols-3 gap-6 border border-white/[0.1] bg-[#0B0B0B]/85 backdrop-blur-sm rounded-2xl px-6 py-5 shrink-0">
+            <div className="grid grid-cols-3 gap-3 sm:gap-6 border border-white/[0.1] bg-[#0B0B0B]/85 backdrop-blur-sm rounded-2xl px-4 sm:px-6 py-4 sm:py-5 shrink-0">
               <div>
-                <p className="text-[9px] uppercase tracking-[0.18em] text-[#777777]">
+                <p className="text-[9px] uppercase tracking-[0.14em] sm:tracking-[0.18em] text-[#777777]">
                   Google Rating
                 </p>
-                <p className="mt-1 font-display font-bold text-2xl sm:text-3xl text-[#DCA04F]">
+                <p className="mt-1 font-display font-bold text-xl sm:text-3xl text-[#DCA04F]">
                   {GOOGLE_PROFILE_STATS.overallRating} ★
                 </p>
               </div>
               <div>
-                <p className="text-[9px] uppercase tracking-[0.18em] text-[#777777]">
+                <p className="text-[9px] uppercase tracking-[0.14em] sm:tracking-[0.18em] text-[#777777]">
                   5★ &amp; 4★ Reviews
                 </p>
-                <p className="mt-1 font-display font-bold text-2xl sm:text-3xl text-[#F5F5F5]">
+                <p className="mt-1 font-display font-bold text-xl sm:text-3xl text-[#F5F5F5]">
                   100+
                 </p>
               </div>
               <div>
-                <p className="text-[9px] uppercase tracking-[0.18em] text-[#777777]">
+                <p className="text-[9px] uppercase tracking-[0.14em] sm:tracking-[0.18em] text-[#777777]">
                   Chambers
                 </p>
-                <p className="mt-2 text-xs font-medium text-[#D8D8D8] flex items-center gap-1.5">
-                  <MapPin className="w-3.5 h-3.5 text-[#DCA04F] shrink-0" />
+                <p className="mt-1.5 sm:mt-2 text-[11px] sm:text-xs font-medium text-[#D8D8D8] flex items-center gap-1 sm:gap-1.5">
+                  <MapPin className="w-3 sm:w-3.5 h-3 sm:h-3.5 text-[#DCA04F] shrink-0" />
                   <span>Vijayawada</span>
                 </p>
               </div>
@@ -160,19 +160,19 @@ export function ReviewsPage({ backgroundImage, onBackHome, onOpenConsultation })
           </div>
 
           {/* Interactive Featured Story Spotlight */}
-          <div className="mt-12 bg-[#0C0C0C]/90 backdrop-blur-md border border-[#DCA04F]/30 rounded-2xl p-6 sm:p-10 relative overflow-hidden">
+          <div className="mt-8 sm:mt-12 bg-[#0C0C0C]/90 backdrop-blur-md border border-[#DCA04F]/30 rounded-2xl p-5 sm:p-10 relative overflow-hidden">
             <Quote
-              className="absolute top-6 right-6 w-16 h-16 text-[#DCA04F]/[0.07] pointer-events-none"
+              className="absolute top-4 right-4 sm:top-6 sm:right-6 w-10 h-10 sm:w-16 sm:h-16 text-[#DCA04F]/[0.07] pointer-events-none"
               strokeWidth={1.2}
             />
 
-            <div className="flex flex-wrap items-center justify-between gap-4 mb-5">
-              <div className="flex items-center gap-3">
-                <span className="text-[10px] uppercase tracking-[0.2em] text-[#DCA04F] font-semibold">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 sm:gap-4 mb-4 sm:mb-5">
+              <div className="flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-1 sm:gap-2.5">
+                <span className="text-[10px] uppercase tracking-[0.18em] sm:tracking-[0.2em] text-[#DCA04F] font-semibold">
                   Featured Client Story
                 </span>
-                <span className="text-white/20">·</span>
-                <span className="text-[10px] uppercase tracking-[0.16em] text-[#888888]">
+                <span className="hidden sm:inline text-white/20">·</span>
+                <span className="text-[10px] uppercase tracking-[0.14em] sm:tracking-[0.16em] text-[#888888]">
                   {spotlight.category}
                 </span>
               </div>
@@ -241,8 +241,8 @@ export function ReviewsPage({ backgroundImage, onBackHome, onOpenConsultation })
       {/* Main Filter + Search + Editorial Masonry Feed */}
       <div className="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12 mt-12">
         {/* Controls Bar */}
-        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-5 pb-8 border-b border-white/[0.06]">
-          <div className="flex flex-wrap items-center gap-2.5">
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 sm:gap-5 pb-6 sm:pb-8 border-b border-white/[0.06]">
+          <div className="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 sm:pb-0 sm:overflow-visible sm:flex-wrap">
             {STORY_FILTERS.map((filter) => {
               const isActive = selectedFilter === filter.id;
               const count = getFilterCount(filter.id);
@@ -251,7 +251,7 @@ export function ReviewsPage({ backgroundImage, onBackHome, onOpenConsultation })
                   key={filter.id}
                   type="button"
                   onClick={() => setSelectedFilter(filter.id)}
-                  className={`px-4 py-2 text-[10px] uppercase tracking-[0.16em] border rounded-full transition-colors cursor-pointer ${
+                  className={`whitespace-nowrap shrink-0 px-3.5 sm:px-4 py-2 text-[10px] uppercase tracking-[0.14em] sm:tracking-[0.16em] border rounded-full transition-colors cursor-pointer ${
                     isActive
                       ? 'bg-[#DCA04F] text-[#080808] border-[#DCA04F] font-semibold'
                       : 'bg-[#0D0D0D] text-[#A8A8A8] border-white/[0.1] hover:border-[#DCA04F]/50 hover:text-[#F5F5F5]'
@@ -277,13 +277,13 @@ export function ReviewsPage({ backgroundImage, onBackHome, onOpenConsultation })
 
         {/* Editorial Masonry Grid (natural height per story — no repetitive boxes) */}
         {filteredStories.length > 0 ? (
-          <div className="mt-10 columns-1 md:columns-2 lg:columns-3 gap-6 space-y-6">
+          <div className="mt-7 sm:mt-10 columns-1 md:columns-2 lg:columns-3 gap-4 sm:gap-6 space-y-4 sm:space-y-6">
             {filteredStories.map((review) => {
               const isLongStory = review.quote.length > 150;
               return (
                 <article
                   key={review.id}
-                  className={`break-inside-avoid rounded-2xl border p-6 transition-all duration-300 hover:-translate-y-0.5 ${
+                  className={`break-inside-avoid rounded-2xl border p-5 sm:p-6 transition-all duration-300 hover:-translate-y-0.5 ${
                     isLongStory
                       ? 'bg-[#101010] border-[#DCA04F]/30 hover:border-[#DCA04F]/65'
                       : 'bg-[#0B0B0B] border-white/[0.08] hover:border-white/[0.22]'
@@ -401,7 +401,7 @@ export function ReviewsPage({ backgroundImage, onBackHome, onOpenConsultation })
         </div>
 
         {/* Bottom Consultation CTA */}
-        <div className="mt-12 border border-white/[0.08] bg-[#101010] rounded-2xl p-8 sm:p-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+        <div className="mt-10 sm:mt-12 border border-white/[0.08] bg-[#101010] rounded-2xl p-6 sm:p-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
           <div>
             <p className="text-[10px] uppercase tracking-[0.2em] text-[#DCA04F]">
               {FIRM_INFO.firmName} · {FIRM_INFO.location}
@@ -412,10 +412,10 @@ export function ReviewsPage({ backgroundImage, onBackHome, onOpenConsultation })
             <p className="mt-2 text-xs text-[#8A8A8A] max-w-xl">{FIRM_INFO.contact.address}</p>
           </div>
 
-          <div className="flex flex-wrap items-center gap-4">
+          <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-4">
             <a
               href={FIRM_INFO.contact.phoneHref}
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-full border border-white/15 hover:border-[#DCA04F] text-xs uppercase tracking-[0.16em] text-[#F5F5F5] hover:text-[#DCA04F] transition-colors"
+              className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full border border-white/15 hover:border-[#DCA04F] text-xs uppercase tracking-[0.16em] text-[#F5F5F5] hover:text-[#DCA04F] transition-colors"
             >
               <Phone className="w-3.5 h-3.5 text-[#DCA04F]" />
               <span>{FIRM_INFO.contact.phone}</span>
@@ -424,7 +424,7 @@ export function ReviewsPage({ backgroundImage, onBackHome, onOpenConsultation })
             <button
               type="button"
               onClick={onOpenConsultation}
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#DCA04F] text-[#080808] text-xs font-semibold uppercase tracking-[0.16em] hover:bg-[#e7b269] transition-colors cursor-pointer"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#DCA04F] text-[#080808] text-xs font-semibold uppercase tracking-[0.16em] hover:bg-[#e7b269] transition-colors cursor-pointer"
             >
               <span>Request Consultation</span>
               <ArrowUpRight className="w-3.5 h-3.5" />
